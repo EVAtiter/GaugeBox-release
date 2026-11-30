@@ -4,26 +4,24 @@
 
 Turn an iPhone or iPad into a live instrument panel for your Mac — and a set of buttons that control it.
 
-**➡️ [Download the latest release](https://github.com/EVAtiter/GaugeBox-release/releases/latest)**
-
 Gauge Box comes in two parts:
 
 | Part | Where to get it |
 | --- | --- |
-| **Gauge Box for Mac** (this repository) — the settings app and the background agent that measures your Mac and runs the buttons | Here (Homebrew or the zip below) |
+| **Gauge Box Station** (for Mac, this repository) — the settings app and the background agent that measures your Mac and runs the buttons | ➡️ [Download the latest release](https://github.com/EVAtiter/GaugeBox-release/releases/latest) (or install with [Homebrew](#homebrew)) |
 | **Gauge Box for iPhone / iPad** — the panel | [App Store](https://apps.apple.com/app/gauge-box/id6839270591) |
 
 The iPhone / iPad app has a demo mode, so you can try every screen without a Mac.
 
 ## Features
 
-- **Your Mac's vitals on an iPhone or iPad** — CPU (total / user / system), memory and swap, disk read / write and free space, network down / up, ping, thermal state, battery, uptime, GPU load, Neural Engine (ANE) load, power draw (whole Mac / SoC / other / GPU), CPU and GPU temperatures, volume and mute, now playing, and the busiest processes. Values update every second. Memory is counted the same way as Activity Monitor. Values a given Mac can't measure show "—" with the reason.
-- **28 instruments** — ring and bar gauges, value tiles, line charts, memory and disk, command output, labels, digital and analog clocks, buttons and button grids, connection status, needle gauges (horizontal, square, round, and a large twin-needle gauge), liquid meters, Nixie tubes and a Nixie clock, a VU meter, dot-matrix charts / meters / numbers / clock, a system monitor, a process list, a media player, and a volume slider. A Smart Stack cycles several instruments in one spot, and page buttons switch pages.
+- **Your Mac's vitals on an iPhone or iPad** — CPU (total / user / system), memory and swap, disk read / write and free space, network down / up, ping, thermal state, battery, uptime, GPU load, Neural Engine (ANE) load, power draw (whole Mac / SoC / other / GPU), CPU and GPU temperatures, volume and mute, now playing, and the busiest processes. It can also show the CPU, memory, and storage of the iPhone / iPad itself (iPhone / iPad app 1.1.0 or later). Values update every second. Memory is counted the same way as Activity Monitor. Values a given Mac can't measure show "—" with the reason.
+- **30 instruments** — ring and bar gauges, value tiles, line charts, memory and disk, command output, labels, digital and analog clocks, buttons and button grids, connection status, needle gauges (horizontal, square, round, and a large twin-needle gauge), liquid meters, Nixie tubes and a Nixie clock, LED digits and an LED clock, a VU meter, dot-matrix charts / meters / numbers / clock, a system monitor, a process list, a media player, and a volume slider. A Smart Stack cycles several instruments in one spot, and page buttons switch pages.
 - **Lay it out your way** — the editor in the Mac app places instruments on a 12 × 6 (iPhone) or 12 × 9 (iPad) grid, with an optional separate portrait layout. Change the surface, corner radius, font, size, and colors per page or per instrument. Live Preview shows unsaved edits on the connected device. Pages can be exported, imported, and created from templates (a Tachometer template is included).
 - **Buttons that control your Mac** — 17 action types: open an app / URL / file, run a shell command, run a Shortcut, press a key combination, type text, macros, turn off the display, lock the screen, sleep, volume, media control, AppleScript, run in turn, toggles (Keep Awake, Mute, or your own on / off actions, with the current state shown on the button), and switch device pages. Buttons can use SF Symbols or your own images, and show whether each run succeeded. The iPhone / iPad only sends a button's ID — what it does is stored on your Mac.
 - **USB or Wi-Fi** — connects over USB when the cable is plugged in and over Wi-Fi otherwise, switching automatically and reconnecting after sleep.
 - **Secure pairing** — scan the QR code shown on the Mac and confirm the matching code on both screens (USB-connected devices can pair without the QR code). Traffic is encrypted and only paired devices can connect.
-- **Made to sit on a desk** — keeps the screen awake while showing the panel (can be turned off), shifts the picture slightly to prevent burn-in, dims when idle or at night, and can return to the home page after a while.
+- **Made to sit on a desk** — keeps the screen awake while showing the panel (can be turned off), shifts the picture slightly to prevent burn-in, dims when idle (you choose how long), while disconnected from the Mac, or at night, and can return to the home page after a while.
 - **English and Japanese** — follows the system language. VoiceOver reads each instrument's name and value on iPhone / iPad.
 
 ## Requirements
@@ -44,14 +42,21 @@ brew install --cask EVAtiter/tap/gauge-box
 
 ### Manual
 
-1. Download `GaugeBox-<version>.zip` from [Releases](https://github.com/EVAtiter/GaugeBox-release/releases/latest)
-2. Unzip and move `Gauge Box.app` to `/Applications`
+1. Download `GaugeBoxStation-<version>.zip` from [Releases](https://github.com/EVAtiter/GaugeBox-release/releases/latest)
+2. Unzip and move `Gauge Box Station.app` to `/Applications`
+
+### Upgrading from Gauge Box 1.0.2 or earlier
+
+In 1.1.0 the Mac app was renamed from “Gauge Box” to “**Gauge Box Station**”. Your settings, pairings, and permissions carry over.
+
+- **Homebrew**: `brew upgrade --cask gauge-box` replaces `Gauge Box.app` with `Gauge Box Station.app`. After upgrading, **open Gauge Box Station once** — it re-registers the stopped agent automatically (your iPhone / iPad won't connect until you do).
+- **Manual**: put `Gauge Box Station.app` in `/Applications` and open it. If the old `Gauge Box.app` is still there, the Settings page tells you so — click **Move to Trash…** to remove it.
 
 The app is signed with a Developer ID and notarized by Apple. It runs without App Sandbox, which it needs to read GPU, power, and temperature data, talk to iPhone / iPad over USB, and run your buttons' actions.
 
 ## Getting started
 
-1. Open **Gauge Box** on your Mac and register the agent on the **Status** page. If macOS asks, allow it in System Settings → General → Login Items. The agent starts at login and has no menu bar icon.
+1. Open **Gauge Box Station** on your Mac and register the agent on the **Settings** page. If macOS asks, allow it in System Settings → General → Login Items. The agent starts at login and has no menu bar icon.
 2. On the **Devices** page, click **Add Device (QR)**.
 3. On your iPhone or iPad, open Gauge Box, tap **Pair with a Mac**, scan the QR code, and confirm that the codes match.
 4. Edit pages and buttons on the **Layouts** and **Actions** pages. Saved changes appear on the device right away.
@@ -66,7 +71,7 @@ The app is signed with a Developer ID and notarized by Apple. It runs without Ap
 
 ## Uninstall
 
-- From the app: **General** → **Uninstall Gauge Box…** removes the settings, pairing keys, and permission records (you can choose to keep your own page templates), then moves the app to the Trash.
+- From the app: **Settings** → **Uninstall Gauge Box Station…** removes the settings, pairing keys, and permission records (you can choose to keep your own page templates), then moves the app to the Trash.
 - With Homebrew: `brew uninstall --zap --cask gauge-box` removes the same things.
 
 ## Privacy
