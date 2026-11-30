@@ -11,7 +11,7 @@ Gauge Box は 2 つでひと組です。
 | | 入手先 |
 | --- | --- |
 | **Mac 用の Gauge Box**（このリポジトリ）— 設定アプリと、Mac を測ってボタンの動作を実行する常駐部分 | ここ（Homebrew か下の zip） |
-| **iPhone・iPad 用の Gauge Box** — 計器盤 | App Store（公開されたらここにリンクを足します） |
+| **iPhone・iPad 用の Gauge Box** — 計器盤 | [App Store](https://apps.apple.com/app/gauge-box/id6839270591) |
 
 iPhone・iPad のアプリにはデモモードがあり、Mac が無くても全部の画面を試せます。
 
