@@ -4,6 +4,8 @@
 
 Turn an iPhone or iPad into a live instrument panel for your Mac — and a set of buttons that control it.
 
+<img src="images/en-home-iphone.jpg" width="100%" alt="Clock, CPU, memory, ping, CPU history, network and disk instruments">
+
 Gauge Box comes in two parts:
 
 | Part | Where to get it |
@@ -23,6 +25,18 @@ The iPhone / iPad app has a demo mode, so you can try every screen without a Mac
 - **Secure pairing** — scan the QR code shown on the Mac and confirm the matching code on both screens (USB-connected devices can pair without the QR code). Traffic is encrypted and only paired devices can connect.
 - **Made to sit on a desk** — keeps the screen awake while showing the panel (can be turned off), shifts the picture slightly to prevent burn-in, dims when idle (you choose how long), while disconnected from the Mac, or at night, and can return to the home page after a while.
 - **English and Japanese** — follows the system language. VoiceOver reads each instrument's name and value on iPhone / iPad.
+
+## Screenshots
+
+Buttons that control your Mac (iPhone)
+
+<img src="images/en-buttons-iphone.jpg" width="100%" alt="Buttons for Finder, Terminal, Safari, Screenshot, Home, and Lock">
+
+Original instruments (iPad)
+
+<img src="images/en-instruments-ipad.jpg" width="100%" alt="Needle gauges, a VU meter, a Nixie tube clock, and dot-matrix numbers on an iPad">
+
+All screenshots were taken in Demo Mode, so a “Demo” badge appears in the top-left corner.
 
 ## Requirements
 
