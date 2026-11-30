@@ -11,7 +11,7 @@ Gauge Box comes in two parts:
 | Part | Where to get it |
 | --- | --- |
 | **Gauge Box for Mac** (this repository) — the settings app and the background agent that measures your Mac and runs the buttons | Here (Homebrew or the zip below) |
-| **Gauge Box for iPhone / iPad** — the panel | App Store (the link will be added here when it is available) |
+| **Gauge Box for iPhone / iPad** — the panel | [App Store](https://apps.apple.com/app/gauge-box/id6839270591) |
 
 The iPhone / iPad app has a demo mode, so you can try every screen without a Mac.
 
