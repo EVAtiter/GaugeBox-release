@@ -6,12 +6,13 @@ Turn an iPhone or iPad into a live instrument panel for your Mac — and a set o
 
 <img src="images/en-home-iphone.jpg" width="100%" alt="Clock, CPU, memory, ping, CPU history, network and disk instruments">
 
-Gauge Box comes in two parts:
+Gauge Box comes in two parts: Gauge Box Station for the Mac you watch, and an app that shows the panel:
 
 | Part | Where to get it |
 | --- | --- |
 | **Gauge Box Station** (for Mac, this repository) — the settings app and the background agent that measures your Mac and runs the buttons | ➡️ [Download the latest release](https://github.com/EVAtiter/GaugeBox-release/releases/latest) (or install with [Homebrew](#homebrew)) |
 | **Gauge Box for iPhone / iPad** — the panel | [App Store](https://apps.apple.com/app/gauge-box/id6839270591) |
+| **Gauge Box Plus** — pages as windows on the Mac desktop, from several Macs at once (a separate app) | App Store (link added after release) |
 
 The iPhone / iPad app has a demo mode, so you can try every screen without a Mac.
 
@@ -21,6 +22,7 @@ The iPhone / iPad app has a demo mode, so you can try every screen without a Mac
 - **30 instruments** — ring and bar gauges, value tiles, line charts, memory and disk, command output, labels, digital and analog clocks, buttons and button grids, connection status, needle gauges (horizontal, square, round, and a large twin-needle gauge), liquid meters, Nixie tubes and a Nixie clock, LED digits and an LED clock, a VU meter, dot-matrix charts / meters / numbers / clock, a system monitor, a process list, a media player, and a volume slider. A Smart Stack cycles several instruments in one spot, and page buttons switch pages.
 - **Lay it out your way** — the editor in the Mac app places instruments on a 12 × 6 (iPhone) or 12 × 9 (iPad) grid, with an optional separate portrait layout. Change the surface, corner radius, font, size, and colors per page or per instrument. Live Preview shows unsaved edits on the connected device. Pages can be exported, imported, and created from templates (a Tachometer template is included).
 - **Buttons that control your Mac** — 17 action types: open an app / URL / file, run a shell command, run a Shortcut, press a key combination, type text, macros, turn off the display, lock the screen, sleep, volume, media control, AppleScript, run in turn, toggles (Keep Awake, Mute, or your own on / off actions, with the current state shown on the button), and switch device pages. Buttons can use SF Symbols or your own images, and show whether each run succeeded. The iPhone / iPad only sends a button's ID — what it does is stored on your Mac.
+- **On the Mac desktop as windows** — with Gauge Box Plus (a separate app with its own in-app purchase), each page opens in its own borderless window. Place windows anywhere, size them from 50% to 100%, and keep them Always on Top or Pin to Wallpaper; they come back in the same place next time. Gauge Box Plus stays connected to several Macs at once, and each window shows its own Mac. It needs Gauge Box Station 1.3.0 or later and connects over your local network only.
 - **USB or Wi-Fi** — connects over USB when the cable is plugged in and over Wi-Fi otherwise, switching automatically and reconnecting after sleep.
 - **Secure pairing** — scan the QR code shown on the Mac and confirm the matching code on both screens (USB-connected devices can pair without the QR code). Traffic is encrypted and only paired devices can connect.
 - **Made to sit on a desk** — keeps the screen awake while showing the panel (can be turned off), shifts the picture slightly to prevent burn-in, dims when idle (you choose how long), while disconnected from the Mac, or at night, and can return to the home page after a while.
@@ -42,6 +44,7 @@ All screenshots were taken in Demo Mode, so a “Demo” badge appears in the to
 
 - Mac: macOS 15 Sequoia or later, Apple Silicon (arm64) only
 - iPhone / iPad: iOS 18 / iPadOS 18 or later
+- Gauge Box Plus: macOS 15 Sequoia or later, Apple Silicon (arm64) only; it connects to Gauge Box Station 1.3.0 or later
 
 ## Installation
 
@@ -75,6 +78,14 @@ The app is signed with a Developer ID and notarized by Apple. It runs without Ap
 3. On your iPhone or iPad, open Gauge Box, tap **Pair with a Mac**, scan the QR code, and confirm that the codes match.
 4. Edit pages and buttons on the **Layouts** and **Actions** pages. Saved changes appear on the device right away.
 
+### Pairing Gauge Box Plus
+
+Gauge Box Plus can't scan a QR code, so you paste the code instead. Pair once for each Mac you want to watch. To watch the Mac you are using, install Gauge Box Station on the same Mac.
+
+1. On the **Devices** page of Gauge Box Station, click **Add Device (QR)**, then **Copy Code**.
+2. In Gauge Box Plus, open **Settings** → **Station**, paste the code into the Pairing field, click **Pairing**, and confirm the matching code in Gauge Box Station.
+3. In **Settings** → **Pages**, check the pages to show. Each opens in its own window.
+
 ### Permissions
 
 - **Login Items** — to run the agent in the background (macOS may ask when you register it).
@@ -82,6 +93,7 @@ The app is signed with a Developer ID and notarized by Apple. It runs without Ap
 - **Automation** — when an AppleScript button controls another app.
 - **Local Network** (Mac and iPhone / iPad) — to connect over Wi-Fi.
 - **Camera** (iPhone / iPad) — to scan the pairing QR code.
+- **Local Network** (Gauge Box Plus) — to accept the connection from Gauge Box Station.
 
 ## Uninstall
 
@@ -90,7 +102,7 @@ The app is signed with a Developer ID and notarized by Apple. It runs without Ap
 
 ## Privacy
 
-Gauge Box collects no personal data and sends nothing to any server. Your Mac talks only to the iPhone / iPad you paired, over USB or your local network. Settings stay on your Mac; pairing keys are kept in the Keychain.
+Gauge Box collects no personal data and sends nothing to any server. Your Mac talks only to the iPhone / iPad and Gauge Box Plus you paired, over USB or your local network. Settings stay on your Mac; pairing keys are kept in the Keychain.
 
 ## Support
 
