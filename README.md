@@ -71,13 +71,6 @@ After updating, open Gauge Box Station once. The agent normally switches to the 
 
 > **To be safe**: in rare cases, the agent may not switch to the new version. Before updating, click **Unregister** in the agent section of the **Settings** page; after updating, open the new Gauge Box Station and click **Register**. Your settings and pairings are kept. If the agent still doesn't switch, restart your Mac.
 
-### Upgrading from Gauge Box 1.0.2 or earlier
-
-In 1.1.0 the Mac app was renamed from “Gauge Box” to “**Gauge Box Station**”. Your settings, pairings, and permissions carry over.
-
-- **Homebrew**: `brew upgrade --cask gauge-box` replaces `Gauge Box.app` with `Gauge Box Station.app`. After upgrading, **open Gauge Box Station once** — it re-registers the stopped agent automatically (your iPhone / iPad won't connect until you do).
-- **Manual**: put `Gauge Box Station.app` in `/Applications` and open it. If the old `Gauge Box.app` is still there, the Settings page tells you so — click **Move to Trash…** to remove it.
-
 The app is signed with a Developer ID and notarized by Apple. It runs without App Sandbox, which it needs to read GPU, power, and temperature data, talk to iPhone / iPad over USB, and run your buttons' actions.
 
 ## Getting started
