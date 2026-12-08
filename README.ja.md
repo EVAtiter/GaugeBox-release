@@ -71,13 +71,6 @@ brew install --cask EVAtiter/tap/gauge-box
 
 > **念のため**: まれに、エージェントが新しい版に切り替わらないことがあります。上げる前に「**設定**」のエージェントの欄で「**登録を解除**」を押し、上げたあと新しい Gauge Box Station を開いて「**登録**」を押すと確実です。設定とペアリングは残ります。それでも切り替わらないときは、Mac を再起動してください。
 
-### 1.0.2 までの Gauge Box から上げるとき
-
-Mac 用のアプリは 1.1.0 で「Gauge Box」から「**Gauge Box Station**」に名前が変わりました。設定・ペアリング・許可はそのまま引き継がれます。
-
-- **Homebrew**: `brew upgrade --cask gauge-box` で `Gauge Box.app` が `Gauge Box Station.app` に置き換わります。上げたあと、**Gauge Box Station を一度開いてください**。止まっていたエージェントを自動で登録し直します（開くまで iPhone・iPad とつながりません）。
-- **手動**: `Gauge Box Station.app` を `/Applications` に入れて開くと、古い `Gauge Box.app` が残っていることを「設定」でお知らせします。「**ゴミ箱に入れる…**」で古いアプリを片付けてください。
-
 Developer ID で署名し、Apple の公証を受けています。GPU・電力・温度を読む、USB で iPhone・iPad とやり取りする、ボタンの動作を実行するために、App Sandbox を使わずに動きます。
 
 ## はじめかた
