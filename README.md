@@ -62,6 +62,15 @@ brew install --cask EVAtiter/tap/gauge-box
 1. Download `GaugeBoxStation-<version>.zip` from [Releases](https://github.com/EVAtiter/GaugeBox-release/releases/latest)
 2. Unzip and move `Gauge Box Station.app` to `/Applications`
 
+### Updating
+
+- **Homebrew**: `brew upgrade --cask gauge-box`
+- **Manual**: download the new zip and replace `Gauge Box Station.app` in `/Applications`
+
+After updating, open Gauge Box Station once. The agent normally switches to the new version by itself.
+
+> **To be safe**: in rare cases, the agent may not switch to the new version. Before updating, click **Unregister** in the agent section of the **Settings** page; after updating, open the new Gauge Box Station and click **Register**. Your settings and pairings are kept. If the agent still doesn't switch, restart your Mac.
+
 ### Upgrading from Gauge Box 1.0.2 or earlier
 
 In 1.1.0 the Mac app was renamed from “Gauge Box” to “**Gauge Box Station**”. Your settings, pairings, and permissions carry over.
