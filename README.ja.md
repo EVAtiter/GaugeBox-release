@@ -31,13 +31,17 @@ iPhone・iPad のアプリにはデモモードがあり、Mac が無くても�
 
 ## 画面
 
+Tachometer のページ（iPhone）
+
+<img src="images/ja-tacho-iphone.jpg" width="100%" alt="GPU の小さなメーター付きのタコメーター・消費電力と温度の棒・ニキシー管の時計・電力計と燃料計">
+
 ボタンで Mac を操作する（iPhone）
 
 <img src="images/ja-buttons-iphone.jpg" width="100%" alt="Finder・ターミナル・Safari・スクショ・ホームへ・ロックのボタン">
 
 オリジナルの計器（iPad）
 
-<img src="images/ja-instruments-ipad.jpg" width="100%" alt="iPad に並んだ針のメーター・VU メーター・ニキシー管の時計・ドットの数字">
+<img src="images/ja-instruments-ipad.jpg" width="100%" alt="iPad に並んだタコメーター・針のメーター・VU メーター・ニキシー管の時計・LED の数字・液体のメーター・ドットのグラフと時計">
 
 画面はどれもデモモードで撮ったもので、左上に「デモ」の印が出ています。
 
