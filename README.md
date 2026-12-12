@@ -31,13 +31,17 @@ The iPhone / iPad app has a demo mode, so you can try every screen without a Mac
 
 ## Screenshots
 
+A Tachometer page (iPhone)
+
+<img src="images/en-tacho-iphone.jpg" width="100%" alt="A tachometer with a GPU sub-gauge, power and temperature bars, a Nixie tube clock, and power and fuel gauges">
+
 Buttons that control your Mac (iPhone)
 
 <img src="images/en-buttons-iphone.jpg" width="100%" alt="Buttons for Finder, Terminal, Safari, Screenshot, Home, and Lock">
 
 Original instruments (iPad)
 
-<img src="images/en-instruments-ipad.jpg" width="100%" alt="Needle gauges, a VU meter, a Nixie tube clock, and dot-matrix numbers on an iPad">
+<img src="images/en-instruments-ipad.jpg" width="100%" alt="A tachometer, needle gauges, a VU meter, a Nixie tube clock, LED digits, a liquid meter, and a dot-matrix chart and clock on an iPad">
 
 All screenshots were taken in Demo Mode, so a “Demo” badge appears in the top-left corner.
 
