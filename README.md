@@ -117,4 +117,4 @@ Gauge Box collects no personal data and sends nothing to any server. Your Mac ta
 
 ---
 
-Copyright © 2026 EVA Titer. All rights reserved.
+Copyright © 2026-2027 EVA Titer. All rights reserved.
