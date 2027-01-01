@@ -117,4 +117,4 @@ Gauge Box は個人の情報を集めず、どのサーバーにも何も送り�
 
 ---
 
-Copyright © 2026 EVA Titer. All rights reserved.
+Copyright © 2026-2027 EVA Titer. All rights reserved.
